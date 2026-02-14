@@ -1,0 +1,27 @@
+body {
+    font-family: "Roboto";
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1f2937;
+    height: 60px;
+}
+
+ul {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    color: #e5e7eb;
+    gap: 15px;
+    font-size: 18px;
+
+}
+
+img {
+    color: white;
+}
