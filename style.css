@@ -10,7 +10,7 @@ body {
 }
 
 
-.container {
+.header-section {
     background-color: #1f2937;
     display: flex;
     justify-content: center;
@@ -127,7 +127,7 @@ button {
 .content-container {
     display: flex;
     justify-content: center;
-    gap: 35px;
+    gap: 40px;
 }
 
 .content {
@@ -138,14 +138,39 @@ button {
 }
 
 .graphic {
-    height: 150px;
-    width: 150px;
-    border: 2px solid #3882f6;
-    border-radius: 10px;
+    height: 200px;
+    width: 200px;
+    border: 5px solid #3882f6;
+    border-radius: 20px;
 }
 
 .content-text {
-    width: 150px;
+    width: 200px;
     text-align: center;
-    font-size: 16px;
+    font-size: 22px;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 820px;
+    padding: 100px;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
+
+.sign {
+    align-self: flex-end;
+    font-size: 24px;
 }
