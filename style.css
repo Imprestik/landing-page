@@ -1,11 +1,31 @@
+/* * {
+    border: 1px solid yellow;
+} */
+
 body {
     font-family: "Roboto";
     margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.container {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    height: 500px;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
 }
 
 .header {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     background-color: #1f2937;
     height: 60px;
@@ -19,9 +39,73 @@ ul {
     color: #e5e7eb;
     gap: 15px;
     font-size: 18px;
-
+    
 }
 
 img {
     color: white;
+}
+
+.hero-section {
+    display: flex;
+    background: #1f2937;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    margin: auto 0;
+}
+
+.hero.main {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero.secondary {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.hero.text {
+    width: 450px;
+}
+
+
+button {
+    border: none;
+}
+
+.hero.button {
+    font-size: 18px;
+    color: #f9faf8;
+    background-color: #3882f6;
+    padding: 5px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height: 230px;
+    background-color: rgb(164, 164, 164);
+}
+
+.hero-left {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero-right {
+    align-items: center;
+}
+
+.hero-left, 
+.hero-right {
+    display: flex;
+    justify-content: center;
 }
