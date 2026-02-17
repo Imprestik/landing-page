@@ -1,5 +1,5 @@
 /* * {
-    border: 1px solid yellow;
+    border: 1px solid red;
 } */
 
 body {
@@ -16,7 +16,7 @@ body {
     justify-content: center;
 }
 
-.wrapper {
+.hero-wrapper {
     height: 500px;
     max-width: 1100px;
     display: flex;
@@ -108,4 +108,44 @@ button {
 .hero-right {
     display: flex;
     justify-content: center;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin: 50px 0 100px;
+}
+
+.information-header {
+    font-size: 32px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.content-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.graphic {
+    height: 150px;
+    width: 150px;
+    border: 2px solid #3882f6;
+    border-radius: 10px;
+}
+
+.content-text {
+    width: 150px;
+    text-align: center;
+    font-size: 16px;
 }
