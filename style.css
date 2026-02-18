@@ -1,6 +1,6 @@
-/* * {
+* {
     border: 1px solid red;
-} */
+}
 
 body {
     font-family: "Roboto";
@@ -172,5 +172,47 @@ button {
 
 .sign {
     align-self: flex-end;
+    font-size: 24px;
+    font-weight: 1000;
+}
+
+.cta-section {
+    display: flex;
+    height: 350px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-container {
+    display: flex;
+    background-color: #3882f6;
+    border-radius: 10px;
+    height: 150px;
+    width: 1400px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.cta-button {
+    font-size: 18px;
+    color: #f9faf8;
+    background-color: #3882f6;
+    padding: 5px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px solid #f9faf8;
+}
+
+.cta-main-text,
+.cta-sub-text {
+    color: #f9faf8;
+}
+.cta-main-text {
+    font-weight: 1000;
     font-size: 24px;
 }
